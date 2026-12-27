@@ -1,12 +1,12 @@
 # PB&Games
 
-Three responsive studio sites for SoulGraft. The selected homepage is **Veil**.
+Three responsive studio sites for SoulGraft. The selected homepage is **Surge**.
 
 | Local page | Design | Why choose it |
 | --- | --- | --- |
 | [Veil](veil.html) | Illustrated cover | The in-game wordmark and key art frame the trailer button. The first scroll shows combat and spell crafting. |
 | [Folio](folio.html) | Studio feature | A paper-colored layout pairs a concise explanation with the trailer. Platforms, genre and release timing follow in one row. |
-| [Surge](surge.html) | Gameplay showcase | A wide combat shot, condensed type and bright play button lead into a strip of full-size gameplay images. |
+| [Surge](surge.html) | Gameplay showcase | A wide combat shot and a peach play button lead into a strip of gameplay images. The type and colors come from SoulGraft. |
 
 ## Build and preview
 
@@ -42,4 +42,4 @@ The intended public URL is [adam-g-klein.github.io/pbandgames-site/](https://ada
 
 ## Credits
 
-Game art, logo, screenshots and trailer come from SoulGraft by PB&Games. The studio eye symbol was created for this site. Steam and Discord marks come from [Simple Icons](https://simpleicons.org/) and belong to their respective owners. Marcellus comes from the game. DM Sans, Newsreader and Barlow Condensed were packaged by [Fontsource](https://fontsource.org/). Font licenses accompany the files under assets/fonts.
+Game art, logo, screenshots and trailer come from SoulGraft by PB&Games. The studio eye symbol was created for this site. Steam and Discord marks come from [Simple Icons](https://simpleicons.org/) and belong to their respective owners. Surge uses the game’s Cinzel Decorative Bold with kerning off for display text and Marcellus for reading. Indigo Night, Deep Violet, cream and peach come from the game’s palette files. The secondary text uses the Air element’s lavender. DM Sans and Newsreader for the alternate designs were packaged by [Fontsource](https://fontsource.org/). Font licenses accompany the files under assets/fonts.

@@ -16,9 +16,9 @@
   font-display: swap;
 }
 @font-face {
-  font-family: Barlow;
-  src: url(assets/fonts/barlow.woff2);
-  font-weight: 800;
+  font-family: Cinzel;
+  src: url(assets/fonts/CinzelDecorative-Bold.ttf);
+  font-weight: 700;
   font-display: swap;
 }
 
@@ -786,17 +786,22 @@ dialog [data-step]:hover,
   padding-top: 80px;
 }
 
-/* Surge — wide gameplay player with a condensed title. */
+/* Surge — SoulGraft's indigo and violet backgrounds, warm highlights and Air lavender. */
 .surge {
-  --bg: #0e1010;
-  --fg: #f7f7f2;
-  --soft: #c6c9c8;
-  --accent: #d2fc5b;
-  --ink: #12150b;
-  --line: #fafaf940;
-  --tint: #191c1c;
+  --night: #2e1e4a;
+  --violet: #4a2c6d;
+  --bg: color-mix(in srgb, var(--night) 35%, black);
+  --fg: #fff6e2;
+  --soft: #c3bde4;
+  --accent: #ffcaa2;
+  --ink: var(--night);
+  --line: #c3bde445;
+  --tint: color-mix(in srgb, var(--violet) 65%, black);
   --round: 0;
   --width: min(90%, 1510px);
+  --heading: Cinzel, Marcellus, Georgia, serif;
+  font-family: Marcellus, Georgia, serif;
+  background: radial-gradient(ellipse 80% 650px at 45% 0, var(--night), transparent), var(--bg);
 }
 .surge .bar {
   height: 76px;
@@ -804,25 +809,42 @@ dialog [data-step]:hover,
 .surge .brand,
 .surge h1,
 .surge h2,
-.surge h3 {
-  font-family: Barlow, Impact, sans-serif;
-  font-weight: 800;
-  text-transform: uppercase;
-  line-height: 1;
-  letter-spacing: -0.01em;
+.surge h3,
+.surge .eyebrow,
+.surge .watch,
+.surge .duration,
+.surge .film-label {
+  font-family: var(--heading);
+  font-weight: 700;
+  font-kerning: none;
+  line-height: 1.18;
+  letter-spacing: 0;
+}
+.surge .eyebrow,
+.surge .film-label,
+.surge .duration {
+  letter-spacing: 0.1em;
+  word-spacing: 0.16em;
 }
 .surge .brand {
-  font-size: 30px;
+  font-size: clamp(18px, 1.65vw, 26px);
 }
 .surge .mark {
   width: 38px;
 }
 .surge h1 {
-  font-size: clamp(75px, 7.9vw, 132px);
-  letter-spacing: -0.025em;
+  font-size: min(5.1vw, 86px);
+  line-height: 1.2;
 }
 .surge h2 {
-  font-size: clamp(42px, 4vw, 72px);
+  font-size: clamp(28px, 3.05vw, 52px);
+}
+.surge h3 {
+  font-size: clamp(20px, 1.65vw, 26px);
+}
+.surge nav {
+  font-size: 16px;
+  font-weight: 400;
 }
 .surge .title-row {
   display: flex;
@@ -853,20 +875,30 @@ dialog [data-step]:hover,
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(0deg, #090513cf, transparent 41%);
+  background: linear-gradient(0deg, #000e, transparent 42%);
 }
 .surge .disc {
   background: var(--accent);
-  color: var(--bg);
+  color: var(--ink);
+  box-shadow: 0 4px 36px #0006;
   width: 112px;
   height: 112px;
   border: 0;
 }
+.surge dialog [data-step]:hover,
+.surge .dismiss:hover {
+  background: var(--violet);
+}
+.surge .trailer:hover .disc {
+  background: var(--fg);
+}
 .surge .watch {
-  font-size: 17px;
+  color: var(--fg);
+  font-size: 16px;
   letter-spacing: 0.08em;
+  word-spacing: 0.14em;
   background: var(--bg);
-  padding: 5px 11px;
+  padding: 9px 14px;
 }
 .surge .watch span {
   display: none;
@@ -899,23 +931,23 @@ dialog [data-step]:hover,
   --gap: 12px;
 }
 .surge .section-top h2 {
-  font-size: 34px;
+  font-size: clamp(19px, 2vw, 32px);
 }
 .surge .gallery {
   padding-top: 36px;
 }
 .surge .game {
   background:
-    linear-gradient(90deg, #101010fa, #111115bf, #101010f7),
+    linear-gradient(90deg, #2e1e4af5, #000b, #2e1e4af5),
     url(assets/images/hero-small.webp) center/cover;
 }
 .surge .contact {
   background: var(--accent);
   color: var(--ink);
-  --soft: #292f1d;
+  --soft: var(--night);
 }
 .surge .contact .btn {
-  background: var(--bg);
+  background: var(--night);
   color: var(--fg);
 }
 .surge .contact .eyebrow,
@@ -944,6 +976,9 @@ dialog [data-step]:hover,
   .folio .hero {
     grid-template-columns: 41fr 55fr;
   }
+  .surge h1 {
+    font-size: 6.25vw;
+  }
   .surge .title-row {
     display: grid;
     grid-template-columns: 1fr auto;
@@ -966,8 +1001,7 @@ dialog [data-step]:hover,
   .surge .bar {
     height: 73px;
   }
-  .brand,
-  .surge .brand {
+  .brand {
     font-size: 24px;
     gap: 7px;
   }
@@ -1136,6 +1170,9 @@ dialog [data-step]:hover,
   .contact {
     padding: 62px 0;
   }
+  .surge h1 {
+    font-size: 64px;
+  }
   .surge .title-row {
     display: flex;
     flex-direction: column;
@@ -1152,8 +1189,7 @@ dialog [data-step]:hover,
   .surge .bar {
     height: 66px;
   }
-  .brand,
-  .surge .brand {
+  .brand {
     font-size: 22px;
   }
   .mark,
@@ -1292,7 +1328,7 @@ dialog [data-step]:hover,
     font-size: clamp(60px, 17vw, 78px);
   }
   .surge h1 {
-    font-size: clamp(64px, 18vw, 90px);
+    font-size: min(13vw, 70px);
   }
   .surge .title-row {
     padding-block: 18px 26px;
@@ -1341,8 +1377,10 @@ dialog [data-step]:hover,
   }
 }
 @media (max-width: 370px) {
-  .brand,
   .surge .brand {
+    font-size: 15px;
+  }
+  .brand {
     font-size: 19px;
   }
   .mark,

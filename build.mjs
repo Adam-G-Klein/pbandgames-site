@@ -29,7 +29,7 @@ function icon(name) {
     return `<svg class="i ${name}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round">${paths[name]}</svg>`
   return readFileSync(`assets/icons/${name}.svg`, 'utf8')
     .replace('<svg ', `<svg class="i ${name}" aria-hidden="true" `)
-    .replaceAll('#d8bdff', 'currentColor')
+    .replaceAll('#ffcaa2', 'currentColor')
 }
 
 const brand = `<a class="brand" href="#top">${icon('mark')}<span>PB&amp;Games</span></a>`

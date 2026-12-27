@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" fill="none" stroke="#d8bdff" stroke-width="1.7">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" fill="none" stroke="#ffcaa2" stroke-width="1.7">
   <path d="M2 26Q26 1 50 26Q26 51 2 26Z"/>
   <path d="M26 1 39 26 26 51 13 26Z"/>
   <circle cx="26" cy="26" r="9.5"/>
-  <path d="m26 18 2.4 5.6L34 26l-5.6 2.4L26 34l-2.4-5.6L18 26l5.6-2.4Z" fill="#d8bdff" stroke="none"/>
+  <path d="m26 18 2.4 5.6L34 26l-5.6 2.4L26 34l-2.4-5.6L18 26l5.6-2.4Z" fill="#ffcaa2" stroke="none"/>
   <path d="m10 10 5 6m27-6-5 6M10 42l5-6m27 6-5-6"/>
 </svg>
